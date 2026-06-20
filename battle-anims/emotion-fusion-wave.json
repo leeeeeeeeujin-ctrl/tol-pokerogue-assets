@@ -1,0 +1,118 @@
+{
+  "id": 9007,
+  "graphic": "TOL- Emotion Fusion Wave",
+  "frames": [
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -18, "zoomX": 58, "zoomY": 58, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 0, "opacity": 145, "priority": 2, "focus": 2 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -18, "zoomX": 72, "zoomY": 72, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 1, "opacity": 190, "priority": 2, "focus": 2 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -18, "zoomX": 92, "zoomY": 92, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 2, "opacity": 230, "priority": 2, "focus": 2 },
+      { "x": 0, "y": -18, "zoomX": 46, "zoomY": 46, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 0, "opacity": 120, "priority": 2, "focus": 2 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -18, "zoomX": 110, "zoomY": 110, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 2, "opacity": 165, "priority": 2, "focus": 2 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 18, "y": -9, "zoomX": 82, "zoomY": 82, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 3, "opacity": 170, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 34, "y": -17, "zoomX": 88, "zoomY": 88, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 4, "opacity": 205, "priority": 2, "focus": 3 },
+      { "x": 19, "y": -10, "zoomX": 56, "zoomY": 56, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 0, "opacity": 90, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 51, "y": -25, "zoomX": 94, "zoomY": 94, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 5, "opacity": 225, "priority": 2, "focus": 3 },
+      { "x": 35, "y": -17, "zoomX": 60, "zoomY": 60, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 1, "opacity": 92, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 68, "y": -34, "zoomX": 98, "zoomY": 98, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 5, "opacity": 220, "priority": 2, "focus": 3 },
+      { "x": 51, "y": -25, "zoomX": 62, "zoomY": 62, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 2, "opacity": 96, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 86, "y": -43, "zoomX": 102, "zoomY": 102, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 4, "opacity": 215, "priority": 2, "focus": 3 },
+      { "x": 68, "y": -34, "zoomX": 64, "zoomY": 64, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 2, "opacity": 90, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 105, "y": -53, "zoomX": 105, "zoomY": 105, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 3, "opacity": 205, "priority": 2, "focus": 3 },
+      { "x": 86, "y": -43, "zoomX": 62, "zoomY": 62, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 1, "opacity": 84, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 122, "y": -62, "zoomX": 94, "zoomY": 94, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 5, "opacity": 170, "priority": 2, "focus": 3 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 74, "zoomY": 74, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 6, "opacity": 185, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 98, "zoomY": 98, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 7, "opacity": 230, "priority": 2, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 52, "zoomY": 52, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 3, "opacity": 130, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 122, "zoomY": 122, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 8, "opacity": 235, "priority": 2, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 78, "zoomY": 78, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 7, "opacity": 165, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 150, "zoomY": 150, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 9, "opacity": 205, "priority": 2, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 104, "zoomY": 104, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 8, "opacity": 135, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 170, "zoomY": 170, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 9, "opacity": 138, "priority": 2, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 126, "zoomY": 126, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 8, "opacity": 92, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 },
+      { "x": 0, "y": -2, "zoomX": 188, "zoomY": 188, "visible": true, "blendType": 1, "target": 2, "graphicFrame": 9, "opacity": 76, "priority": 2, "focus": 1 }
+    ],
+    [
+      { "x": 0, "y": 0, "zoomX": 100, "zoomY": 100, "visible": true, "target": 0, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 2 },
+      { "x": 128, "y": -64, "zoomX": 100, "zoomY": 100, "visible": true, "target": 1, "graphicFrame": 0, "opacity": 255, "locked": true, "priority": 1, "focus": 1 }
+    ]
+  ],
+  "frameTimedEvents": {
+    "0": [
+      { "frameIndex": 0, "resourceName": "PRSFX- Bubble.wav", "volume": 62, "pitch": 132, "eventType": "AnimTimedSoundEvent" }
+    ],
+    "5": [
+      { "frameIndex": 5, "resourceName": "PRSFX- Water Pulse.wav", "volume": 70, "pitch": 116, "eventType": "AnimTimedSoundEvent" }
+    ],
+    "13": [
+      { "frameIndex": 13, "resourceName": "PRSFX- Sparkling Aria2.wav", "volume": 76, "pitch": 125, "eventType": "AnimTimedSoundEvent" }
+    ]
+  },
+  "position": 3,
+  "hue": 0
+}

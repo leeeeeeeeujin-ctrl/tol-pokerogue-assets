@@ -1,0 +1,40 @@
+﻿{
+    "textures":  [
+                     {
+                         "scale":  1,
+                         "format":  "RGBA8888",
+                         "frames":  [
+                                        {
+                                            "rotated":  false,
+                                            "spriteSourceSize":  {
+                                                                     "y":  0,
+                                                                     "w":  128,
+                                                                     "h":  128,
+                                                                     "x":  0
+                                                                 },
+                                            "trimmed":  false,
+                                            "filename":  "0001.png",
+                                            "sourceSize":  {
+                                                               "h":  128,
+                                                               "w":  128
+                                                           },
+                                            "frame":  {
+                                                          "y":  0,
+                                                          "w":  128,
+                                                          "h":  128,
+                                                          "x":  0
+                                                      }
+                                        }
+                                    ],
+                         "size":  {
+                                      "h":  128,
+                                      "w":  128
+                                  },
+                         "image":  "13.png"
+                     }
+                 ],
+    "meta":  {
+                 "version":  "1.0",
+                 "app":  "codex"
+             }
+}
