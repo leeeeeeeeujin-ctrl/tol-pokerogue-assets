@@ -5,7 +5,7 @@
                          "format":  "RGBA8888",
                          "size":  {
                                       "w":  251,
-                                      "h":  1094
+                                      "h":  1124
                                   },
                          "scale":  1,
                          "frames":  [
@@ -8153,6 +8153,48 @@
                                             "frame":  {
                                                           "x":  40,
                                                           "y":  1064,
+                                                          "w":  40,
+                                                          "h":  30
+                                                      }
+                                        },
+                                        {
+                                            "filename":  "8906",
+                                            "rotated":  false,
+                                            "trimmed":  false,
+                                            "sourceSize":  {
+                                                               "w":  40,
+                                                               "h":  30
+                                                           },
+                                            "spriteSourceSize":  {
+                                                                     "x":  0,
+                                                                     "y":  0,
+                                                                     "w":  40,
+                                                                     "h":  30
+                                                                 },
+                                            "frame":  {
+                                                          "x":  0,
+                                                          "y":  1094,
+                                                          "w":  40,
+                                                          "h":  30
+                                                      }
+                                        },
+                                        {
+                                            "filename":  "8906s",
+                                            "rotated":  false,
+                                            "trimmed":  false,
+                                            "sourceSize":  {
+                                                               "w":  40,
+                                                               "h":  30
+                                                           },
+                                            "spriteSourceSize":  {
+                                                                     "x":  0,
+                                                                     "y":  0,
+                                                                     "w":  40,
+                                                                     "h":  30
+                                                                 },
+                                            "frame":  {
+                                                          "x":  40,
+                                                          "y":  1094,
                                                           "w":  40,
                                                           "h":  30
                                                       }
